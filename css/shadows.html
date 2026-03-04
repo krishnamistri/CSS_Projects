@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        :root{
+             --primary-color: brown;
+            --custom-width:330px;
+
+        }
+
+        .container{
+            background-color: antiquewhite;
+            height: 650px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box{
+            /* --primary-color: brown;
+            --custom-width:330px; */
+            background-color: rgb(170, 235, 213);
+            width: var(--custom-width);
+            height: 330px;
+            border: 1px solid var(--primary-color);
+            margin: 5px;
+            padding: 5px;
+            box-shadow: -10px 15px var(--primary-color);
+             /* box-shadow: 10px 15px 18px black; */
+            /* box-shadow: 10px 15px 5px 20px rgb(247, 172, 172); */
+            /* box-shadow: inset 10px 15px 5px brown; */
+            /* box-shadow: 10px 15px 5px red, 10px 15px 5px beige;
+         */
+        
+        
+        
+        }
+
+
+        img{
+            width: 100px;
+        }
+
+        #head1{
+            /* text-shadow: 1px 2px 1px aliceblue;
+            */
+
+            /* text-shadow: antiquewhite 12px 13px;
+         */
+            /* text-shadow: 12px 13px; */
+
+            text-shadow: 2px 6px brown, 2px 5px blue;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="box">
+        <img src="download.png">
+        <h2 id="head1">welcome to mackdonals</h2>
+        <p>Lorem ipsum, dolor sit amet consectetur 
+        adipisicing elit. Blanditiis quod eius, tempore quasi molestiae eum saepe
+         voluptatem perspiciatis ea, minus iste numquam voluptatibus officia laudantium 
+         eos, exercitationem omnis quas quaerat.</p>
+    </div>
+    
+    </div>
+
+</body>
+</html>

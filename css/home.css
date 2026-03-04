@@ -1,0 +1,65 @@
+.h1{
+  
+
+    h1{
+        text-align: center;
+        text-decoration:underline;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    p{
+        text-align: center;
+        text-decoration: underline;
+     
+    }
+
+   
+}
+ .summary{
+    h2{
+        text-align: center;
+        background-color: aliceblue;
+
+        p{
+            text-align: center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+        }
+
+    }}
+
+    .p1{
+        
+        h2{
+        text-align: center;
+        background-color: aliceblue;
+        }
+
+        h4{
+            text-decoration: underline;
+        }
+
+    }
+
+    .education{
+
+        h2{
+             text-align: center;
+        background-color: aliceblue;
+
+        }
+        h4{
+            text-decoration: underline;
+        }
+    }
+
+    .skill{
+        h2{
+        text-align: center;
+        background-color: aliceblue;
+        }
+        h4{
+            text-decoration: underline;
+        }
+
+    }

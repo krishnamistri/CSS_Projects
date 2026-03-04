@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            width: 100%;
+            height: 100%;
+
+        }
+
+        .container{
+            width: 100%;
+            height: 100%;
+            display: grid;
+            gap: 1rem;
+            background-color: black;
+            padding:4rem ;
+
+            grid-template-areas: 
+            "header header header"
+            "sidebar C1 C1 "
+            " sidebar C2 C3"
+            " footer footer footer"
+            
+            
+         ;
+        }
+
+        .item{
+
+            background-color: rgb(67, 67, 154);
+            border: 1px solid black;
+            padding: 1rem;
+        }
+
+        #header{
+
+            grid-area: header;
+        }
+
+        
+
+        #sidebar{
+
+            grid-area: sidebar;
+        }
+         
+        #C1{
+
+            grid-area: C1;
+
+        }
+
+        #C2{
+
+            grid-area: C2;
+        }
+
+
+        #C3{
+
+            grid-area: C3;
+        }
+
+        #footer{
+
+            grid-area: footer;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+
+    <div class="item" id="header">header</div>
+    <div class="item" id="sidebar">sidebar</div>
+    <div class="item" id="C1">C1</div>
+    <div class="item" id="c2">C2</div>
+    <div class="item" id="c3">C3</div>
+    <div class="item" id="footer">Footer</div>
+   
+
+
+        
+    </div>
+</body>
+</html>

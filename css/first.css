@@ -1,0 +1,13 @@
+h1{
+    color: blue;
+    background-color: cornsilk;
+    text-align: center;
+    font-size: 900;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: normal;
+    font-style: inherit;
+    text-decoration: underline 5px double;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 2px 2px  black;
+
+}

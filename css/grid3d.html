@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+   <style>
+     *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body{
+        width: 100%;
+        height: 100%;
+
+
+    }
+
+    .container{
+        background-color: antiquewhite;
+        padding: 5rem;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 1rem;
+    }
+    .item{
+        padding: 2rem;
+        height: 150px;
+        width: 150px;
+        background-color: aqua;
+        border: 2px solid  black;
+        
+    }
+
+    #RX:hover{
+
+        transform: rotateX(45deg);
+    }
+
+    #RY:hover{
+
+        transform: rotateY(45deg);
+    }
+
+    #RZ:hover{
+
+        transform: rotateZ(45deg);
+    }
+
+    #TX:hover{
+
+        transform: translateX(-100px);
+    }
+
+     #TY:hover{
+
+        transform: translateY(-100px);
+    }
+
+     #TZ:hover{
+
+        transform:perspective(300px) translateZ(100px);
+    }
+
+     #SX:hover{
+
+        transform: ScaleX(1.5);
+    }
+
+     #SY:hover{
+
+        transform: ScaleY(1.5);
+    }
+
+     #SZ:hover{
+
+        transform:perspective(300px) rotateY(30deg);
+    }
+
+
+   </style>
+</head>
+<body>
+
+    <div class="container">
+
+
+    <div class="item" id="RX">rotetx</div>
+    <div class="item" id="RY">rotety</div>
+    <div class="item" id="RZ">rotetz</div>
+    <div class="item" id="TX">translateX</div>
+    <div class="item" id="TY">translateY</div>
+    <div class="item" id="TZ">translateZ</div>
+    <div class="item" id="SX">ScaleX</div>
+    <div class="item" id="SY">ScaleY</div>
+    <div class="item" id="SZ">ScaleZ</div>
+
+
+    
+
+    </div>
+    
+</body>
+</html>
